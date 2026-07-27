@@ -1,0 +1,6 @@
+{
+  "name": "스마트 날씨 & AI 생활 기상 캐스터",
+  "description": "기상청 단기예보 데이터와 Gemini AI를 활용한 실시간 날씨, AI 맞춤 옷차림 및 외출 라이프스타일 추천 앱",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
